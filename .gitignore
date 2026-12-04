@@ -1,0 +1,64 @@
+# ============================================================
+# hm-insurance .gitignore
+# 原则：只忽略构建产物、缓存、依赖、密钥；
+#      materials/ 里的课程资料要入库（云备份）
+# ============================================================
+
+# ---------- Python 缓存 / 虚拟环境 / 构建产物 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.uv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---------- Node / 前端构建 ----------
+node_modules/
+.next/
+out/
+.vite/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# ---------- Jupyter 缓存 ----------
+.ipynb_checkpoints/
+
+# ---------- 日志 / 临时文件 ----------
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ---------- IDE / 系统 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 密钥 ----------
+# materials 里有 4 个 .env（可能含真实 key），默认不入库；
+# 如果你确认它们只是课程占位/假 key，想一起备份，删掉下面 .env 两行即可。
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
