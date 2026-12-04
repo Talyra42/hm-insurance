@@ -1,0 +1,7 @@
+# MinIO 官方镜像已从 Docker Hub 下架（minio/minio 404，quay 需要登录）。
+# 这里用 Bitnami 的 legacy 镜像顶上，S3 API 兼容，Milvus 可以正常连。
+# 基础 compose 里的 command / volume 保持不变，用 root 跑以写 /minio_data。
+services:
+  minio:
+    image: bitnamilegacy/minio:latest
+    user: root
